@@ -1,0 +1,399 @@
+?variant="standard" title="Abhay Bhai Cricket Analyst – Landing Page" id="83621"}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080e19">
+
+<title>Abhay Bhai | Cricket Analyst</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100svh;
+    background:
+        radial-gradient(circle at 50% 5%, rgba(0,210,255,.13), transparent 40%),
+        #070d17;
+    font-family: 'Inter', sans-serif;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px;
+    overflow: hidden;
+}
+
+.card {
+    width: 100%;
+    max-width: 390px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 25px;
+    padding: 20px 19px 16px;
+    background: linear-gradient(155deg, #15253a, #0b1422 48%, #101a2a);
+    border: 1px solid rgba(65,210,255,.25);
+    box-shadow:
+        0 20px 70px rgba(0,0,0,.55),
+        0 0 35px rgba(0,190,255,.08);
+}
+
+.card::before {
+    content: "";
+    position: absolute;
+    width: 230px;
+    height: 230px;
+    top: -130px;
+    right: -80px;
+    background: rgba(0,204,255,.15);
+    filter: blur(60px);
+    pointer-events: none;
+}
+
+.top-line {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    margin-bottom: 15px;
+}
+
+.live-dot {
+    height: 7px;
+    width: 7px;
+    border-radius: 50%;
+    background: #29f5a4;
+    box-shadow: 0 0 10px #29f5a4;
+    animation: blink 1.3s infinite;
+}
+
+.top-text {
+    color: #8ce9ff;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+@keyframes blink {
+    50% { opacity: .3; }
+}
+
+.logo-box {
+    width: 82px;
+    height: 82px;
+    margin: 0 auto 12px;
+    border-radius: 23px;
+    padding: 3px;
+    background: linear-gradient(135deg,#5ceaff,#e8c879,#168bba);
+    box-shadow: 0 0 25px rgba(0,205,255,.2);
+}
+
+.logo-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 20px;
+    background: #101b2a;
+}
+
+.brand {
+    text-align: center;
+}
+
+.brand h1 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 23px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    background: linear-gradient(90deg,#ffffff,#74eaff,#e9d18e);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.brand p {
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #8ba9c1;
+    margin-top: 6px;
+    font-weight: 700;
+}
+
+.divider {
+    width: 65px;
+    height: 2px;
+    margin: 15px auto;
+    background: linear-gradient(90deg,transparent,#42dfff,transparent);
+}
+
+.description {
+    text-align: center;
+    font-size: 11px;
+    line-height: 1.7;
+    color: #b4c4d5;
+    max-width: 290px;
+    margin: 0 auto 16px;
+}
+
+.stats-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 11px;
+}
+
+.stats-heading h3 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 10px;
+    letter-spacing: 1.3px;
+    color: #e6f7ff;
+}
+
+.stats-heading span {
+    font-size: 8px;
+    color: #56dfff;
+    letter-spacing: 1px;
+}
+
+.stats-box {
+    background: rgba(255,255,255,.035);
+    border: 1px solid rgba(255,255,255,.07);
+    border-radius: 15px;
+    padding: 12px 13px;
+}
+
+.stat {
+    margin-bottom: 12px;
+}
+
+.stat:last-child {
+    margin-bottom: 0;
+}
+
+.stat-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 7px;
+}
+
+.stat-info span:first-child {
+    font-size: 10px;
+    font-weight: 600;
+    color: #c5d7e7;
+}
+
+.percentage {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    color: #62e6ff;
+}
+
+.progress {
+    width: 100%;
+    height: 6px;
+    border-radius: 20px;
+    background: #263648;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    border-radius: 20px;
+    width: 0;
+    background: linear-gradient(90deg,#087cae,#4ce8ff);
+    box-shadow: 0 0 12px rgba(50,215,255,.5);
+    animation: load 1.6s ease-out forwards;
+}
+
+.fill1 { --target: 94%; }
+.fill2 { --target: 98%; }
+.fill3 { --target: 93%; }
+
+@keyframes load {
+    to { width: var(--target); }
+}
+
+.note {
+    font-size: 8px;
+    color: #8296a9;
+    text-align: center;
+    margin-top: 9px;
+}
+
+.join-area {
+    margin-top: 17px;
+}
+
+.join-btn {
+    position: relative;
+    width: 100%;
+    border: none;
+    border-radius: 13px;
+    padding: 15px 12px;
+    color: #06121d;
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: .5px;
+    background: linear-gradient(110deg,#55e7ff,#b4f4ff,#e8d18c);
+    box-shadow: 0 5px 24px rgba(54,209,255,.2);
+    cursor: pointer;
+    transition: .25s ease;
+}
+
+.join-btn:active {
+    transform: scale(.97);
+}
+
+.join-btn:hover {
+    box-shadow: 0 5px 30px rgba(54,209,255,.4);
+}
+
+.join-sub {
+    text-align: center;
+    font-size: 9px;
+    color: #91a8ba;
+    margin-top: 9px;
+}
+
+.footer {
+    margin-top: 16px;
+    padding-top: 11px;
+    border-top: 1px solid rgba(255,255,255,.07);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    color: #71899d;
+    font-size: 8px;
+    letter-spacing: .5px;
+}
+
+.footer strong {
+    color: #53dfff;
+    font-weight: 700;
+}
+
+@media (min-width: 600px) {
+    body {
+        background: #050a12;
+    }
+}
+
+@media (max-height: 690px) {
+    .card {
+        padding: 13px 17px 11px;
+    }
+
+    .top-line { margin-bottom: 9px; }
+    .logo-box { width: 65px; height: 65px; margin-bottom: 8px; }
+    .brand h1 { font-size: 20px; }
+    .divider { margin: 10px auto; }
+    .description { margin-bottom: 10px; }
+    .stats-box { padding: 9px 12px; }
+    .stat { margin-bottom: 9px; }
+    .join-area { margin-top: 11px; }
+    .footer { margin-top: 10px; padding-top: 8px; }
+}
+</style>
+</head>
+
+<body>
+
+<main class="card">
+
+    <div class="top-line">
+        <span class="live-dot"></span>
+        <span class="top-text">CRICKET ANALYSIS COMMUNITY</span>
+    </div>
+
+    <div class="logo-box">
+        <img src="logo.png" alt="Abhay Bhai Logo">
+    </div>
+
+    <div class="brand">
+        <h1>ABHAY BHAI</h1>
+        <p>CRICKET ANALYST</p>
+    </div>
+
+    <div class="divider"></div>
+
+    <p class="description">
+        Get access to cricket match insights, detailed analysis
+        and regular updates. Stay informed with the community.
+    </p>
+
+    <div class="stats-heading">
+        <h3>PERFORMANCE OVERVIEW</h3>
+        <span>KEY INDICATORS</span>
+    </div>
+
+    <div class="stats-box">
+
+        <div class="stat">
+            <div class="stat-info">
+                <span>Success Rate</span>
+                <span class="percentage">94%</span>
+            </div>
+            <div class="progress">
+                <div class="progress-fill fill1"></div>
+            </div>
+        </div>
+
+        <div class="stat">
+            <div class="stat-info">
+                <span>Analysis Accuracy</span>
+                <span class="percentage">98%</span>
+            </div>
+            <div class="progress">
+                <div class="progress-fill fill2"></div>
+            </div>
+        </div>
+
+        <div class="stat">
+            <div class="stat-info">
+                <span>Active Rate</span>
+                <span class="percentage">93%</span>
+            </div>
+            <div class="progress">
+                <div class="progress-fill fill3"></div>
+            </div>
+        </div>
+
+    </div>
+
+    <p class="note">
+        Performance indicators are illustrative and not guarantees
+        of future results.
+    </p>
+
+    <div class="join-area">
+        <button class="join-btn" type="button"
+        onclick="window.open('https://t.me/+DF31_TiM8ExkYTU1','_blank','noopener')">
+            JOIN THE ANALYSIS COMMUNITY →
+        </button>
+
+        <p class="join-sub">
+            Cricket insights • Match updates • Community
+        </p>
+    </div>
+
+    <div class="footer">
+        POWERED BY <strong>MAHADEV GROWTH STUDIO</strong>
+    </div>
+
+</main>
+
+</body>
+</html>
